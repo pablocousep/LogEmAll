@@ -13,7 +13,7 @@ App para llevar el seguimiento de series, películas, anime, juegos y libros: pe
 
 ## Qué incluye
 
-- Cuenta con Google o correo y sincronización entre dispositivos; funciona también sin conexión y sin cuenta.
+- Cuenta con Google o correo y sincronización entre dispositivos; funciona también sin conexión.
 - Importar desde Letterboxd, IMDb, TV Time, Trakt, Simkl, SeriesGuide, Moviebase o un CSV propio, con revisión antes de añadir.
 - Escudo anti-spoilers y recomendaciones «Para ti».
 - Dónde ver cada título en España.
